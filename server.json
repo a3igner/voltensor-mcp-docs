@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.voltensor/voltensor-mcp",
+  "title": "Voltensor — HK Volatility Surfaces & Audited OTC Pricing",
+  "description": "Independent HK equity vol surfaces and audited accumulator/OTC pricing with provenance hashes.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.voltensor.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Voltensor API key as 'Bearer vt_live_<key>'. Get one from your account dashboard at https://voltensor.com.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/a3igner/voltensor-mcp-docs",
+    "source": "github"
+  }
+}

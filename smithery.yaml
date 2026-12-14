@@ -1,0 +1,22 @@
+# smithery.yaml
+# Smithery configuration for the hosted Voltensor MCP server.
+# Remote-URL publish path: https://smithery.ai/new (or
+# `smithery mcp publish "https://api.voltensor.com/mcp" -n a3igner/voltensor`).
+# This file documents the config schema; the remote path supplies it inline.
+startCommand:
+  type: http
+  url: https://api.voltensor.com/mcp
+configSchema:
+  type: object
+  required:
+    - apiKey
+  properties:
+    apiKey:
+      type: string
+      title: Voltensor API Key
+      description: "Bearer token from your Voltensor account dashboard (https://voltensor.com)."
+      x-from:
+        header: Authorization
+        value: "Bearer {{apiKey}}"
+exampleConfig:
+  apiKey: vt_live_your_api_key_here
