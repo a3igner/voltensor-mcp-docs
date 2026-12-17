@@ -26,7 +26,7 @@ every valuation carries a provenance hash.
 
 ## What it serves
 
-37 read-only, idempotent, timestamped tools across the catalogue:
+40 read-only, idempotent, timestamped tools across the catalogue:
 
 - **Volatility surfaces** — SVI-fitted surfaces (per-stock and index), term
   structure, ATM spot, VHSI/VIX levels, 25Δ skew.
@@ -73,6 +73,19 @@ The tools appear prefixed `voltensor__<tool>` (Claude) / `mcp_voltensor_*`
 
 Get a key: sign in at https://voltensor.com, open your dashboard, issue a key.
 The Free tier is 1,000 calls/month.
+
+### The same kernel over REST and the SDK
+
+The MCP server is one of three interfaces to the same calculations. The other
+two read the same registry and return the same numbers:
+
+- **REST API** — `https://api.voltensor.com/v1/...`, same bearer key.
+  `GET /v1/tools` lists the catalogue; `GET /v1/{tool}` calls any tool. It
+  serves 39 of the 40 tools here — `service__health` is MCP-only.
+- **Python SDK** — `pip install voltensor`, a thin wrapper over the REST API
+  that reads the catalogue from the server on first use.
+
+Full reference: https://voltensor.com/api-docs/
 
 ## Coverage
 
