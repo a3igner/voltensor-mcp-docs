@@ -1,31 +1,38 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.voltensor/voltensor-mcp",
-  "title": "Voltensor — HK Volatility Surfaces & Audited OTC Pricing",
+  "title": "Voltensor \u2014 HK Volatility Surfaces & Audited OTC Pricing",
   "description": "Audited HK equity vol surfaces and OTC/accumulator pricing with provenance hashes.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://voltensor.com",
   "icons": [
     {
-      "src": "https://voltensor.com/assets/logo/voltensor-appicon.svg",
-      "mimeType": "image/svg+xml",
+      "src": "https://voltensor.com/assets/logo/voltensor-appicon-512x512.png",
+      "sizes": [
+        "512x512"
+      ],
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://voltensor.com/assets/logo/voltensor-appicon.svg?v=2",
       "sizes": [
         "any"
-      ]
+      ],
+      "mimeType": "image/svg+xml"
     },
     {
       "src": "https://voltensor.com/assets/logo/voltensor-appicon-256x256.png",
-      "mimeType": "image/png",
       "sizes": [
         "256x256"
-      ]
+      ],
+      "mimeType": "image/png"
     },
     {
       "src": "https://voltensor.com/assets/logo/voltensor-appicon-180x180.png",
-      "mimeType": "image/png",
       "sizes": [
         "180x180"
-      ]
+      ],
+      "mimeType": "image/png"
     }
   ],
   "remotes": [
