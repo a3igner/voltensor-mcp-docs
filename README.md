@@ -1,6 +1,7 @@
 # Voltensor — HK Volatility Surfaces & Audited OTC Pricing
 
 [![Voltensor — HK Volatility Surfaces & Audited OTC Pricing MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.voltensor/voltensor-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.voltensor/voltensor-mcp)
+[![mcptry](https://mcptry.com/badge/com.voltensor/voltensor-mcp)](https://mcptry.com/servers/com.voltensor/voltensor-mcp)
 
 Audit-grade volatility-surface and structured-product pricing for Hong Kong
 listed equities, delivered over the Model Context Protocol — one

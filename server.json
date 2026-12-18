@@ -2,8 +2,32 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.voltensor/voltensor-mcp",
   "title": "Voltensor — HK Volatility Surfaces & Audited OTC Pricing",
-  "description": "Independent HK equity vol surfaces and audited accumulator/OTC pricing with provenance hashes.",
-  "version": "1.0.0",
+  "description": "Audited HK equity vol surfaces and OTC/accumulator pricing with provenance hashes.",
+  "version": "1.1.0",
+  "websiteUrl": "https://voltensor.com",
+  "icons": [
+    {
+      "src": "https://voltensor.com/assets/logo/voltensor-appicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://voltensor.com/assets/logo/voltensor-appicon-256x256.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://voltensor.com/assets/logo/voltensor-appicon-180x180.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
